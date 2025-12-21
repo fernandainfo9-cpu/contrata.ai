@@ -1,3 +1,4 @@
+Deploy inicial na Vercel
 # Contrata.AI
 
 MVP de um gerador de currículos com IA em Next.js + TypeScript + Tailwind.
